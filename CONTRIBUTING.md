@@ -8,6 +8,7 @@ Thanks for helping improve Trade Risk Journal.
 - No trade signals or profit claims.
 - Keep the core dependency-free (Python standard library only).
 - Add or update tests for every behaviour change.
+- Note user-visible changes in `CHANGELOG.md`.
 
 ## Development
 
