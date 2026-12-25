@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to the paper-trading journal
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the journaling or risk-discipline habit you are trying to build.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: >
+        What should the tool do? Example commands and output are welcome.
+        Please keep in mind the ground rules: paper trading only, no broker
+        connections or credentials, no order placement, no trade signals,
+        and no third-party dependencies.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered (optional)
+      description: Other ways you have tried to solve this, e.g. a spreadsheet.

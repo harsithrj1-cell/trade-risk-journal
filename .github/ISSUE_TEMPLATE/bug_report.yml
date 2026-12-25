@@ -1,0 +1,38 @@
+name: Bug report
+description: Report something that does not work as documented
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you run, what did you expect, and what happened instead?
+      placeholder: |
+        Command: python3 trade_journal.py stats
+        Expected: ...
+        Actual: ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Trade Risk Journal version
+      description: Output of `python3 trade_journal.py --version`
+      placeholder: "trade_journal.py 0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version and operating system
+      placeholder: "Python 3.12 on macOS / Windows / Linux"
+    validations:
+      required: true
+  - type: textarea
+    id: journal
+    attributes:
+      label: Example journal data (optional)
+      description: >
+        A minimal paper_trades.json that reproduces the problem helps a lot.
+        Please remove anything personal first — this tool never needs broker
+        credentials, and you should never paste any.
